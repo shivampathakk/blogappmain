@@ -1,0 +1,194 @@
+
+{
+  "users": [
+    {
+      "id": "2cc0",
+      "name": "Shivam pathak",
+      "email": "a@gmail.com",
+      "phone": "4243738373",
+      "password": "Shivam@16"
+    },
+    {
+      "id": "108c",
+      "name": "Mayank pathak",
+      "email": "b@gmail.com",
+      "phone": "2783418743",
+      "password": "Shivam@16"
+    },
+    {
+      "id": "164e",
+      "name": "raman verma",
+      "email": "raman@gmail.com",
+      "phone": "7137378393",
+      "password": "Balaji@16"
+    },
+    {
+      "id": "8080",
+      "name": "test user ",
+      "email": "test@gmail.com",
+      "phone": "2333344444",
+      "password": "Aa1234"
+    },
+    {
+      "id": "d61c",
+      "name": "Shivam Pathak",
+      "email": "c@gmail.com",
+      "phone": "9918924081",
+      "password": "Shivam@16"
+    },
+    {
+      "id": "1f0d",
+      "name": "shivam pathak",
+      "email": "d@gmail.com",
+      "phone": "9918924081",
+      "password": "Balaji@16"
+    },
+    {
+      "id": "ae7f",
+      "name": "Rahul Singh ",
+      "email": "rahul@gmail.com",
+      "phone": "4949494644",
+      "password": "Balaji@16"
+    },
+    {
+      "id": "ea73",
+      "name": "Hello world ",
+      "email": "hello@gmail.com",
+      "phone": "8299077817",
+      "password": "Balaji@16"
+    },
+    {
+      "id": "f735",
+      "name": "Demo users",
+      "email": "demos@gmail.com",
+      "phone": "9918924081",
+      "password": "Balaji@16"
+    },
+    {
+      "id": "58b0",
+      "name": "John Williams ",
+      "email": "john@gmail.com",
+      "phone": "9969655282",
+      "password": "sR@123456"
+    }
+  ],
+  "posts": [
+    {
+      "id": "ab4d",
+      "title": "Hello",
+      "content": "Dsjk  dsklk ujhdhjkhjks ",
+      "image": null,
+      "likes": 1,
+      "authorId": "108c",
+      "authorName": "Mayank pathak",
+      "createdAt": "2025-10-31T08:33:52.228Z",
+      "likedBy": [
+        "2cc0"
+      ]
+    },
+    {
+      "id": "8a4e",
+      "title": "Vh",
+      "content": "Vbby",
+      "image": null,
+      "likes": 2,
+      "authorId": "d61c",
+      "authorName": "Shivam Pathak",
+      "createdAt": "2025-11-02T14:22:48.995Z",
+      "likedBy": [
+        "f735",
+        "58b0"
+      ]
+    },
+    {
+      "id": "5776",
+      "title": "Vikvjcu",
+      "content": "Ucogogotfifiififig jzjssjsj snsjsjsjs sjsjsjsksks sjsksksksks. Zjskskskszk zjsksksksksksk sksksks",
+      "image": null,
+      "likes": 0,
+      "likedBy": [],
+      "authorId": "d61c",
+      "authorName": "Shivam Pathak",
+      "createdAt": "2025-11-02T19:26:34.781Z"
+    },
+    {
+      "id": "eb2c",
+      "title": "Xucucu",
+      "content": "Ch vvck",
+      "image": null,
+      "likes": 0,
+      "likedBy": [],
+      "authorId": "d61c",
+      "authorName": "Shivam Pathak",
+      "createdAt": "2025-11-02T19:27:45.564Z"
+    },
+    {
+      "id": "15b9",
+      "title": "Jcigcj",
+      "content": "Gxckdyxjcifugi",
+      "image": null,
+      "likes": 2,
+      "likedBy": [
+        "2cc0",
+        "58b0"
+      ],
+      "authorId": "d61c",
+      "authorName": "Shivam Pathak",
+      "createdAt": "2025-11-02T19:28:05.187Z"
+    },
+    {
+      "id": "7114",
+      "title": "Snsn",
+      "content": "Nwwmke",
+      "image": null,
+      "likes": 0,
+      "likedBy": [],
+      "authorId": "1f0d",
+      "authorName": "shivam pathak",
+      "createdAt": "2025-11-02T20:17:25.724Z"
+    },
+    {
+      "id": "f28e",
+      "title": "Test",
+      "content": "Description ",
+      "image": "file:///storage/emulated/0/Android/data/com.blogging/files/Pictures/64b780bd-5459-4d62-b632-52a2b77f6383.jpg",
+      "likes": 1,
+      "likedBy": [
+        "58b0"
+      ],
+      "authorId": "f735",
+      "authorName": "Demo users",
+      "createdAt": "2025-11-03T06:06:00.219Z"
+    },
+    {
+      "id": "bc55",
+      "title": "Post title ",
+      "content": "Description of post",
+      "image": "file:///storage/emulated/0/Android/data/com.blogging/files/Pictures/fe7d3e1d-ed3b-4e80-a960-e5b8968a3ce3.jpg",
+      "likes": 0,
+      "likedBy": [],
+      "authorId": "58b0",
+      "authorName": "John Williams "
+    },
+    {
+      "id": "fdd2",
+      "title": "Manish",
+      "content": "Jist fun time\n",
+      "image": "file:///storage/emulated/0/Android/data/com.blogging/files/Pictures/f1be0e2f-1a52-4342-87b9-421a898fbc4f.jpg",
+      "likes": 0,
+      "likedBy": [],
+      "authorId": "58b0",
+      "authorName": "John Williams "
+    },
+    {
+      "id": "9aa5",
+      "title": "Cv",
+      "content": "Vbccvxhkjhhhu",
+      "image": "file:///storage/emulated/0/Android/data/com.blogging/files/Pictures/0a3bb60e-f5f6-48fe-9164-270e60458d97.jpg",
+      "likes": 0,
+      "likedBy": [],
+      "authorId": "2cc0",
+      "authorName": "Shivam pathak"
+    }
+  ]
+}
